@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Archived — Consolidated into [`Jackxiaozhiren/veristack`](https://github.com/Jackxiaozhiren/veristack)**
+> Data Science Agent has been merged into **Veristack** as the Stage 2 (`Evidence-Grounded Analysis & BH-FDR Confounder Guardrail`) engine. Please visit the new repository for active updates, benchmarks, and unified MCP integration.
+
 <div align="center">
 
 # Data Science Agent
